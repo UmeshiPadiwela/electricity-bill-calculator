@@ -56,6 +56,10 @@ This project was developed to practise Java programming concepts such as conditi
 - Input validation
 - Basic arithmetic operations
 
+## 📸 Application Output
+
+![Electricity Bill Calculator Output](screenshots/bill-output.png)
+
 ## 👩‍💻 Author
 
 **Umeshi Padiwela**
