@@ -58,7 +58,7 @@ This project was developed to practise Java programming concepts such as conditi
 
 ## 📸 Application Output
 
-![Electricity Bill Calculator Output](screenshots/bill-output.png)
+![Electricity Bill Calculator Output](bill-output.png)
 
 ## 👩‍💻 Author
 
